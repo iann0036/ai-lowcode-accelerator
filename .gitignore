@@ -1,0 +1,63 @@
+# Add .env files to gitignore (keep examples)
+.env
+.env.local
+.env.prod
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# AI Models
+models/
+*.model
+*.pt
+*.onnx
+
+# Uploads
+uploads/
+static/uploads/
+
+# Backups
+backups/
+
+# SSL certificates
+ssl/
+*.pem
+*.key
+*.crt
