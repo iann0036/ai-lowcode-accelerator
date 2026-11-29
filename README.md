@@ -10,6 +10,8 @@ A reference architecture for AI tooling using Open WebUI, Langflow and LiteLLM. 
 
 ## 🏗️ Architecture
 
+![Architecture Diagram](./arch.png)
+
 ![Architecture Diagram](./E2E_AI_v5.drawio.png)
 
 ### How the Worker connects Langflow to Open WebUI
