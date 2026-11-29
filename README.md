@@ -1,5 +1,7 @@
 # AI Workflow Builder
 
+> Presented at AWS re:Invent 2026 (COM311)
+
 A reference architecture for AI tooling using Open WebUI, Langflow and LiteLLM. Everything runs locally under Docker Compose:
 
 - **Open WebUI**: the chat interface, with Google SSO.
